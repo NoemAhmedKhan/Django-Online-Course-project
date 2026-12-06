@@ -11,6 +11,10 @@ ALLOWED_HOSTS = ["*"]
 CSRF_TRUSTED_ORIGINS = [
     "https://*.googleusercontent.com",
     "https://*.colab.research.google.com",
+    "https://8000-m-s-ase1a11-10lfl8w9pzs3s-a.asia-east1.prod.r.colab.dev",
+    "https://*.colab.dev",
+    "https://*.googleusercontent.com",
+    "https://*.colab.research.google.com"
 ]
 
 INSTALLED_APPS = [
